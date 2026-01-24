@@ -13,6 +13,11 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Ensure app root fills the viewport so the map can use 100% height */
+html, body, #root, #root > div {
+  height: 100%;
+}
+
 a {
   font-weight: 500;
   color: #646cff;
@@ -24,8 +29,8 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
+  /* Allow the root to control layout and height so the map can fill it */
+  display: block;
   min-width: 320px;
   min-height: 100vh;
 }
