@@ -1,2 +1,2 @@
 # Gas_Calc_Project
-idk
+Calculate average gas price between two points on map.
